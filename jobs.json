@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 05:55 UTC",
+ "updated": "2026-12-25 13:40 UTC",
  "jobs": [
   {
    "title": "SDG Integration Analyst",
@@ -2306,7 +2306,7 @@
   },
   {
    "title": "Specijalista za tehničku nabavku (m/ž)/Procurement Engineer (m/f)",
-   "link": "https://www.mojposao.ba/posao/495a47f9-f930-11f1-9e57-42010a9c001c/specijalista-za-tehnicku-nabavku-mzprocurement-engineer-mf?source=search_results&jmSearchId=b8617f73-f40a-4c7e-9241-52d6f84afa33&searchId=b8617f73-f40a-4c7e-9241-52d6f84afa33&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/495a47f9-f930-11f1-9e57-42010a9c001c/specijalista-za-tehnicku-nabavku-mzprocurement-engineer-mf?source=search_results&jmSearchId=0754e573-d6aa-4df2-90ed-22d958bf8b96&searchId=0754e573-d6aa-4df2-90ed-22d958bf8b96&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 80,
@@ -2320,25 +2320,6 @@
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
    "snippet": "Specijalista za tehničku nabavku (m/ž)/Procurement Engineer (m/f)",
-   "first_seen": "2026-12-25",
-   "stale": false
-  },
-  {
-   "title": "Arhitekta / Građevinski inženjer / Mašinski inženjer (m/ž)",
-   "link": "https://www.mojposao.ba/posao/e26bc521-f532-11f1-9e57-42010a9c001c/arhitekta--gradjevinski-inzenjer--masinski-inzenjer-mz?source=search_results&jmSearchId=b8617f73-f40a-4c7e-9241-52d6f84afa33&searchId=b8617f73-f40a-4c7e-9241-52d6f84afa33&searchSource=jobmatching",
-   "source": "MojPosao",
-   "origin": "MojPosao",
-   "score": 80,
-   "track": "construction",
-   "why": [
-    "građevinski",
-    "inženjer",
-    "arhitekta"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "Arhitekta / Građevinski inženjer / Mašinski inženjer (m/ž)",
    "first_seen": "2026-12-25",
    "stale": false
   },
@@ -2660,6 +2641,25 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "– Civil / Construction Management Engineer CTG - Committed To Good Port-au-Prince Senior - Senior level",
    "first_seen": "2026-12-12",
+   "stale": false
+  },
+  {
+   "title": "– Civil Engineer – Earthquake / Seismic Engineering and Infrastructure CTG - Committed To Good Port-au-Prince Senior - Senior level",
+   "link": "https://www.impactpool.org/jobs/1252684",
+   "source": "Impactpool",
+   "origin": "Impactpool",
+   "score": 65,
+   "track": "construction",
+   "why": [
+    "civil engineer",
+    "infrastructure",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "– Civil Engineer – Earthquake / Seismic Engineering and Infrastructure CTG - Committed To Good Port-au-Prince Senior - Senior level",
+   "first_seen": "2026-12-25",
    "stale": false
   },
   {
@@ -4949,6 +4949,42 @@
    "stale": false
   },
   {
+   "title": "Project Management Support Senior Officer",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5656",
+   "source": "UNOPS",
+   "origin": "UNOPS",
+   "score": 35,
+   "track": "project_management",
+   "why": [
+    "project management",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Project Management Support Senior Officer",
+   "first_seen": "2026-12-25",
+   "stale": false
+  },
+  {
+   "title": "Project Management Support Senior Assistant",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5658",
+   "source": "UNOPS",
+   "origin": "UNOPS",
+   "score": 35,
+   "track": "project_management",
+   "why": [
+    "project management",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Project Management Support Senior Assistant",
+   "first_seen": "2026-12-25",
+   "stale": false
+  },
+  {
    "title": "Project Management Support Officer",
    "link": "https://www.devex.com/jobs/project-management-support-officer-2480700",
    "source": "Devex",
@@ -5153,37 +5189,37 @@
    "stale": false
   },
   {
-   "title": "Operations Officer (Civil Engineer) CDB - Caribbean Development Bank Barbados 20",
-   "link": "https://www.impactpool.org/jobs/1252583",
+   "title": "Electrical Project Engineer (EN-EL-CS-2026-187-GRAP) CERN - European Organization for Nuclear Research Geneva Mid",
+   "link": "https://www.impactpool.org/jobs/1251095",
    "source": "Impactpool",
    "origin": "Impactpool",
    "score": 30,
    "track": "construction",
    "why": [
-    "civil engineer"
+    "engineer"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "Operations Officer (Civil Engineer) CDB - Caribbean Development Bank Barbados 20",
-   "first_seen": "2026-12-24",
+   "snippet": "Electrical Project Engineer (EN-EL-CS-2026-187-GRAP) CERN - European Organization for Nuclear Research Geneva Mid",
+   "first_seen": "2026-12-25",
    "stale": false
   },
   {
-   "title": "TEMPORARY POST - Civil Engineer- SOFCOM NATO - North Atlantic Treaty Organization Mons NATO Grade G17",
-   "link": "https://www.impactpool.org/jobs/1248079",
-   "source": "Impactpool",
-   "origin": "Impactpool",
+   "title": "Geodetski inženjer - Geodetski tehničar (m/ž)",
+   "link": "https://posao.klix.ba/oglasi/geodetski-inzenjer-geodetski-tehnicar-mz-duljevic/11374",
+   "source": "Klix Posao",
+   "origin": "Klix Posao",
    "score": 30,
    "track": "construction",
    "why": [
-    "civil engineer"
+    "inženjer"
    ],
    "deadline": "",
    "status": "CHECK",
    "reason": "deadline not found - open the vacancy",
-   "snippet": "TEMPORARY POST - Civil Engineer- SOFCOM NATO - North Atlantic Treaty Organization Mons NATO Grade G17",
-   "first_seen": "2026-12-23",
+   "snippet": "Geodetski inženjer - Geodetski tehničar (m/ž)",
+   "first_seen": "2026-12-25",
    "stale": false
   },
   {
@@ -5204,8 +5240,25 @@
    "stale": false
   },
   {
+   "title": "Fasadni inženjer (m/ž)",
+   "link": "https://www.mojposao.ba/posao/883db5c2-0065-11f2-9e57-42010a9c001c/fasadni-inzenjer-mz?source=search_results&jmSearchId=0754e573-d6aa-4df2-90ed-22d958bf8b96&searchId=0754e573-d6aa-4df2-90ed-22d958bf8b96&searchSource=jobmatching",
+   "source": "MojPosao",
+   "origin": "MojPosao",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "inženjer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Fasadni inženjer (m/ž)",
+   "first_seen": "2026-12-25",
+   "stale": false
+  },
+  {
    "title": "Serviser građevinske opreme i mehanizacije",
-   "link": "https://www.mojposao.ba/posao/72211fbe-ff8c-11f1-9e57-42010a9c001c/serviser-gradjevinske-opreme-i-mehanizacije?source=search_results&jmSearchId=b8617f73-f40a-4c7e-9241-52d6f84afa33&searchId=b8617f73-f40a-4c7e-9241-52d6f84afa33&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/72211fbe-ff8c-11f1-9e57-42010a9c001c/serviser-gradjevinske-opreme-i-mehanizacije?source=search_results&jmSearchId=0754e573-d6aa-4df2-90ed-22d958bf8b96&searchId=0754e573-d6aa-4df2-90ed-22d958bf8b96&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
@@ -5222,7 +5275,7 @@
   },
   {
    "title": "Referent nabavke (m/ž)",
-   "link": "https://www.mojposao.ba/posao/523d88d0-fe11-11f1-9e57-42010a9c001c/referent-nabavke-mz?source=search_results&jmSearchId=b8617f73-f40a-4c7e-9241-52d6f84afa33&searchId=b8617f73-f40a-4c7e-9241-52d6f84afa33&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/523d88d0-fe11-11f1-9e57-42010a9c001c/referent-nabavke-mz?source=search_results&jmSearchId=0754e573-d6aa-4df2-90ed-22d958bf8b96&searchId=0754e573-d6aa-4df2-90ed-22d958bf8b96&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
@@ -5239,7 +5292,7 @@
   },
   {
    "title": "Metalurg / mašinski inženjer – rukovodilac procesa topljenja i livenja (m/ž)",
-   "link": "https://www.mojposao.ba/posao/b8c3afc9-fd41-11f1-9e57-42010a9c001c/metalurg--masinski-inzenjer-%E2%80%93-rukovodilac-procesa-topljenja-i-livenja-mz?source=search_results&jmSearchId=b8617f73-f40a-4c7e-9241-52d6f84afa33&searchId=b8617f73-f40a-4c7e-9241-52d6f84afa33&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/b8c3afc9-fd41-11f1-9e57-42010a9c001c/metalurg--masinski-inzenjer-%E2%80%93-rukovodilac-procesa-topljenja-i-livenja-mz?source=search_results&jmSearchId=0754e573-d6aa-4df2-90ed-22d958bf8b96&searchId=0754e573-d6aa-4df2-90ed-22d958bf8b96&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
@@ -5385,6 +5438,74 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "Consultant on Energy Efficiency for RAC Equipment",
    "first_seen": "2026-12-15",
+   "stale": false
+  },
+  {
+   "title": "Programme Coordinator (Culture)",
+   "link": "https://careers.unesco.org/job/Baghdad-Programme-Coordinator-%28Culture%29/1380825657/",
+   "source": "UNESCO",
+   "origin": "UNESCO",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "coordinator"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Programme Coordinator (Culture)",
+   "first_seen": "2026-12-22",
+   "stale": false
+  },
+  {
+   "title": "Analyst, Service Now Engineer",
+   "link": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Service-Now-Engineer/1222742001/",
+   "source": "EBRD",
+   "origin": "EBRD",
+   "score": 30,
+   "track": "construction",
+   "why": [
+    "engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Analyst, Service Now Engineer",
+   "first_seen": "2026-12-18",
+   "stale": false
+  },
+  {
+   "title": "Associate, Service Architecture",
+   "link": "https://jobs.ebrd.com/job/Sofia-Associate%2C-Service-Architecture/1463312933/",
+   "source": "EBRD",
+   "origin": "EBRD",
+   "score": 30,
+   "track": "architecture_heritage",
+   "why": [
+    "architecture"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Associate, Service Architecture",
+   "first_seen": "2026-12-24",
+   "stale": false
+  },
+  {
+   "title": "Principal, Solution Architect - Application and Integration",
+   "link": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Solution-Architect-Application-and-Integration/1423760133/",
+   "source": "EBRD",
+   "origin": "EBRD",
+   "score": 30,
+   "track": "architecture_heritage",
+   "why": [
+    "architect"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Principal, Solution Architect - Application and Integration",
+   "first_seen": "2026-12-18",
    "stale": false
   },
   {
@@ -5711,6 +5832,23 @@
    "stale": false
   },
   {
+   "title": "Project Management Support Officer",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5657",
+   "source": "UNOPS",
+   "origin": "UNOPS",
+   "score": 30,
+   "track": "project_management",
+   "why": [
+    "project management"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "reason": "deadline not found - open the vacancy",
+   "snippet": "Project Management Support Officer",
+   "first_seen": "2026-12-25",
+   "stale": false
+  },
+  {
    "title": "Data Engineer",
    "link": "https://careers.unops.org/careersmarketplace/JobDetail/5610",
    "source": "UNOPS",
@@ -5742,91 +5880,6 @@
    "reason": "deadline not found - open the vacancy",
    "snippet": "Monitoring, Evaluation, Accountability, and Learning Officer (Santiago Network)",
    "first_seen": "2026-12-24",
-   "stale": false
-  },
-  {
-   "title": "Programme Coordinator (Culture)",
-   "link": "https://careers.unesco.org/job/Baghdad-Programme-Coordinator-%28Culture%29/1380825657/",
-   "source": "UNESCO",
-   "origin": "UNESCO",
-   "score": 30,
-   "track": "project_management",
-   "why": [
-    "coordinator"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "Programme Coordinator (Culture)",
-   "first_seen": "2026-12-22",
-   "stale": false
-  },
-  {
-   "title": "Associate, Quality Engineer - Corporate Functions",
-   "link": "https://jobs.ebrd.com/job/Sofia-Associate%2C-Quality-Engineer-Corporate-Functions/1404423333/",
-   "source": "EBRD",
-   "origin": "EBRD",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "Associate, Quality Engineer - Corporate Functions",
-   "first_seen": "2026-12-11",
-   "stale": false
-  },
-  {
-   "title": "Analyst, Service Now Engineer",
-   "link": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Service-Now-Engineer/1222742001/",
-   "source": "EBRD",
-   "origin": "EBRD",
-   "score": 30,
-   "track": "construction",
-   "why": [
-    "engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "Analyst, Service Now Engineer",
-   "first_seen": "2026-12-18",
-   "stale": false
-  },
-  {
-   "title": "Associate, Service Architecture",
-   "link": "https://jobs.ebrd.com/job/Sofia-Associate%2C-Service-Architecture/1463312933/",
-   "source": "EBRD",
-   "origin": "EBRD",
-   "score": 30,
-   "track": "architecture_heritage",
-   "why": [
-    "architecture"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "Associate, Service Architecture",
-   "first_seen": "2026-12-24",
-   "stale": false
-  },
-  {
-   "title": "Principal, Solution Architect - Application and Integration",
-   "link": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Solution-Architect-Application-and-Integration/1423760133/",
-   "source": "EBRD",
-   "origin": "EBRD",
-   "score": 30,
-   "track": "architecture_heritage",
-   "why": [
-    "architect"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "reason": "deadline not found - open the vacancy",
-   "snippet": "Principal, Solution Architect - Application and Integration",
-   "first_seen": "2026-12-18",
    "stale": false
   },
   {
@@ -7318,7 +7371,7 @@
   "Devex": {
    "items": 20,
    "matches": 5,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://www.devex.com/jobs/search?query=construction",
    "status": "OK",
    "detail": "https://www.devex.com/jobs/feed.rss"
@@ -7326,18 +7379,26 @@
   "Impactpool": {
    "items": 40,
    "matches": 25,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://www.impactpool.org/search?q=construction%20engineer",
    "status": "OK",
    "detail": "https://www.impactpool.org/search?q=construction"
   },
   "Klix Posao": {
-   "items": 23,
-   "matches": 1,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "items": 21,
+   "matches": 2,
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://posao.klix.ba/oglasi",
    "status": "OK",
    "detail": "https://posao.klix.ba/oglasi"
+  },
+  "UN Careers": {
+   "items": 490,
+   "matches": 33,
+   "last_ok": "2026-12-25 13:40 UTC",
+   "manual": "https://careers.un.org/jobopenings?language=en",
+   "status": "OK",
+   "detail": "https://careers.un.org/jobfeed"
   },
   "WFP": {
    "items": 0,
@@ -7347,18 +7408,10 @@
    "status": "FAIL",
    "detail": "HTTPError: HTTP Error 429: Too Many Requests"
   },
-  "UN Careers": {
-   "items": 490,
-   "matches": 33,
-   "last_ok": "2026-12-25 05:55 UTC",
-   "manual": "https://careers.un.org/jobopenings?language=en",
-   "status": "OK",
-   "detail": "https://careers.un.org/jobfeed"
-  },
   "MojPosao": {
    "items": 91,
    "matches": 5,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://www.mojposao.ba/pretraga-poslova?sortBy=adtype",
    "status": "OK",
    "detail": "https://www.mojposao.ba/pretraga-poslova?locations=Bosna%20i%20Hercegovina&sortBy=adtype"
@@ -7366,7 +7419,7 @@
   "UNICEF": {
    "items": 214,
    "matches": 161,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://jobs.unicef.org/en-us/listing/",
    "status": "OK",
    "detail": "https://careers.pageuppeople.com/671/cw/en/rss"
@@ -7374,23 +7427,15 @@
   "UNIDO": {
    "items": 38,
    "matches": 2,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://careers.unido.org/search/",
    "status": "OK",
    "detail": "https://careers.unido.org/search/?q=&sortColumn=referencedate&sortDirection=desc"
   },
-  "UNOPS": {
-   "items": 105,
-   "matches": 35,
-   "last_ok": "2026-12-25 05:55 UTC",
-   "manual": "https://careers.unops.org/",
-   "status": "OK",
-   "detail": "https://rss.careers.unops.org/"
-  },
   "UNESCO": {
    "items": 50,
    "matches": 4,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://careers.unesco.org/viewalljobs/",
    "status": "OK",
    "detail": "https://careers.unesco.org/search/?q=&sortColumn=referencedate&sortDirection=desc"
@@ -7404,41 +7449,49 @@
    "detail": "HTTPError: HTTP Error 401: CSOD Unauthorized Exception:Check your credentials."
   },
   "UNFPA": {
-   "items": 49,
+   "items": 47,
    "matches": 4,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/jobs",
    "status": "OK",
    "detail": "estm.fa.em2.oraclecloud.com"
   },
-  "EBRD": {
-   "items": 40,
-   "matches": 8,
-   "last_ok": "2026-12-25 05:55 UTC",
-   "manual": "https://jobs.ebrd.com/viewalljobs/",
-   "status": "OK",
-   "detail": "https://jobs.ebrd.com/search/?q=&sortColumn=referencedate&sortDirection=desc"
-  },
-  "OSCE": {
-   "items": 20,
-   "matches": 0,
-   "last_ok": "2026-12-25 05:55 UTC",
-   "manual": "https://vacancies.osce.org/jobs/search/",
-   "status": "OK",
-   "detail": "https://vacancies.osce.org/latest-jobs"
-  },
   "UN Women": {
    "items": 38,
    "matches": 4,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs",
    "status": "OK",
    "detail": "estm.fa.em2.oraclecloud.com"
   },
+  "EBRD": {
+   "items": 38,
+   "matches": 6,
+   "last_ok": "2026-12-25 13:40 UTC",
+   "manual": "https://jobs.ebrd.com/viewalljobs/",
+   "status": "OK",
+   "detail": "https://jobs.ebrd.com/search/?q=&sortColumn=referencedate&sortDirection=desc"
+  },
+  "UNOPS": {
+   "items": 108,
+   "matches": 38,
+   "last_ok": "2026-12-25 13:40 UTC",
+   "manual": "https://careers.unops.org/",
+   "status": "OK",
+   "detail": "https://rss.careers.unops.org/"
+  },
+  "OSCE": {
+   "items": 20,
+   "matches": 0,
+   "last_ok": "2026-12-25 13:40 UTC",
+   "manual": "https://vacancies.osce.org/jobs/search/",
+   "status": "OK",
+   "detail": "https://vacancies.osce.org/latest-jobs"
+  },
   "Council of Europe": {
    "items": 7,
    "matches": 1,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://www.coe.int/en/web/jobs",
    "status": "OK",
    "detail": "https://talents.coe.int/en_GB/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200"
@@ -7454,7 +7507,7 @@
   "EIB": {
    "items": 0,
    "matches": 0,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://www.eib.org/en/about/careers/index",
    "status": "OK",
    "detail": "erecruitment.eib.org"
@@ -7462,15 +7515,15 @@
   "Save the Children": {
    "items": 98,
    "matches": 19,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
    "status": "OK",
    "detail": "hcri.fa.em2.oraclecloud.com"
   },
   "IOM": {
-   "items": 191,
+   "items": 190,
    "matches": 40,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs",
    "status": "OK",
    "detail": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com"
@@ -7478,7 +7531,7 @@
   "UNDP": {
    "items": 125,
    "matches": 19,
-   "last_ok": "2026-12-25 05:55 UTC",
+   "last_ok": "2026-12-25 13:40 UTC",
    "manual": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
    "status": "OK",
    "detail": "estm.fa.em2.oraclecloud.com"
